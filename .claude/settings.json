@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import docx; print\\('ok'\\)\" 2>&1)",
+      "PowerShell(python -m pip show python-docx 2>&1)",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\evdim\\\\swamp\\\\output\" -ErrorAction SilentlyContinue | Select-Object Name, @{n='KB';e={[math]::Round\\($_.Length/1KB,0\\)}})",
+      "PowerShell(python -c \"import os; files = os.listdir\\(r'c:\\\\Users\\\\evdim\\\\swamp\\\\output'\\); print\\('\\\\n'.join\\(files\\) if files else 'EMPTY'\\)\")",
+      "Bash(python make_article.py)",
+      "WebSearch"
+    ]
+  }
+}

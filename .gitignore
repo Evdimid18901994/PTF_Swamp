@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.Python
+
+# Generated output
+output/
+
+# Large raster files (satellite imagery)
+*.tiff
+*.tif
+*.img
+
+# Preview images (auto-generated)
+preview_*.png
+preview_*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.env
